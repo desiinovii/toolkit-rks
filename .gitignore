@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# hasil program, dibuat ulang tiap run
+laporan.txt
+baseline-*.txt
