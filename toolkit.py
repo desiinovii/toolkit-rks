@@ -1,5 +1,5 @@
 # %% [markdown]
-# # Praktikum Pekan IX: Berkas, Galat, Modul
+# # Toolkit RKS - Pekan X
 # **Nama:** Desi Novianti  
 #
 # **NIM:** 4332611003  
@@ -18,7 +18,7 @@ def cek_port(p):
         return "berisiko"
     return "aman"
 
-# %% [markdown]
+
 # Soal 3: muat data dari berkas, tangani berkas yang tidak ada
 def muat(nama):
     ports = []
@@ -56,8 +56,8 @@ def hash_berkas(nama):
             h.update(blok)
     return h.hexdigest()
 
-# %% [markdown]
-# Soal 1: cek integritas berkas 
+
+# Soal 1: cek integritas berkas (baseline -> simpan; ada -> bandingkan)
 def menu_integritas():
     nama = input("Nama berkas: ").strip()
     try:
@@ -99,3 +99,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
