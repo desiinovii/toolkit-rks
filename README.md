@@ -13,3 +13,4 @@ python toolkit.py
 
 Letakkan `ports.txt` (satu port per baris) di folder yang sama.
 Jika berkas tidak ada, program mulai dengan data kosong.
+Dibuat untuk tugas Pekan X RKS101.
